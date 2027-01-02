@@ -22,12 +22,24 @@ blocks:
     cards: []
   - type: "imageText"
     title: "Qui sommes-nous ?"
-    text: "La Fundación Rosario Gatón (FRG) est une organisation à but non lucratif dédiée aux droits de l'homme et au développement socio-économique, qui œuvre pour être présente sur les cinq continents. Nous établissons des alliances pour réduire l'extrême pauvreté, l'inégalité sociale et la faim, ainsi que pour prévenir la violence sexiste, le terrorisme, la traite des êtres humains et la maltraitance animale. Nous soutenons également les secteurs les plus vulnérables en favorisant l'inclusion, un logement digne, la micro-économie et l'accès aux services de base."
+    text: "La Fundación Rosario Gatón est une institution à caractère social engagée dans la réduction de la pauvreté et l'inclusion sociale."
     image: "photos/2019-01-23-se-reune-con-el-embajador-de-guatemala-para-fortalecer/01.webp"
     imageAlt: "Réunion de travail de la Fundación Rosario Gatón avec l'ambassadeur du Guatemala en République Dominicana."
     buttons:
       - label: "En savoir plus"
         href: "/fr/nosotros/"
+  - type: "cards"
+    title: "Mission, vision et principes"
+    items:
+      - title: "Mission"
+        icon: "heart"
+        text: "Réduire la pauvreté et promouvoir l'inclusion sociale à travers des projets, la formation, le bénévolat et des alliances qui génèrent de réelles opportunités pour les personnes et les communautés."
+      - title: "Vision"
+        icon: "users"
+        text: "Être une fondation de référence pour son impact social, sa capacité à fédérer les efforts et son engagement en faveur d'une société plus juste, inclusive et solidaire."
+      - title: "Principes"
+        icon: "briefcase"
+        text: "Solidarité, inclusion, engagement, unité, action, transparence et responsabilité sociale, avec la jeunesse comme moteur de changement."
   - type: "stats"
     items:
       - label: "Années de fondation"

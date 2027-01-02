@@ -22,12 +22,24 @@ blocks:
     cards: []
   - type: "imageText"
     title: "關於我們"
-    text: "Fundación Rosario Gatón (FRG) 是一個非營利的人權與社會經濟發展組織，致力於在五大洲建立影響力。我們建立夥伴關係以減少極端貧窮、社會不平等和飢餓，並預防性別暴力、恐怖主義、人口販運和虐待動物。我們同時支持最弱勢的群體，推動包容性、有尊嚴的住房、微型經濟以及對基本服務的獲得。"
+    text: "Fundación Rosario Gatón 是一個致力於減少貧困和社會包容的社會性質機構。"
     image: "photos/2019-01-23-se-reune-con-el-embajador-de-guatemala-para-fortalecer/01.webp"
     imageAlt: "Fundación Rosario Gatón 與瓜地馬拉駐多明尼加共和國大使舉行工作會議。"
     buttons:
       - label: "了解更多"
         href: "/zh-TW/nosotros/"
+  - type: "cards"
+    title: "使命、願景與原則"
+    items:
+      - title: "使命"
+        icon: "heart"
+        text: "透過項目、培訓、志願服務和合作夥伴關係，減少貧困並促進社會包容，為個人和社區創造真正的機會。"
+      - title: "願景"
+        icon: "users"
+        text: "成為一家在社會影響力、凝聚各方努力的能力以及對更公正、包容和團結社會的承諾方面具有代表性的基金會。"
+      - title: "原則"
+        icon: "briefcase"
+        text: "團結、包容、承諾、團結一致、行動、透明度和社會責任，並以青年作為變革的推動力。"
   - type: "stats"
     items:
       - label: "成立年數"

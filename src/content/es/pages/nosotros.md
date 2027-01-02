@@ -4,7 +4,7 @@ slug: "nosotros"
 locale: "es"
 order: 20
 nav: true
-description: "Conoce la Fundación Rosario Gatón: misión, visión, valores y equipo."
+description: "Conoce la Fundación Rosario Gatón: misión, visión, principios y equipo."
 legacyPath: "/nosotros/"
 noAutoTranslate: false
 blocks:
@@ -25,20 +25,20 @@ blocks:
         value: "300+"
   - type: "imageText"
     title: "¿Quiénes somos?"
-    text: "La Fundación Rosario Gatón (FRG) es una organización de derechos humanos y desarrollo socioeconómico sin fines de lucro, que trabaja para tener presencia en los cinco continentes. Establecemos alianzas para disminuir la extrema pobreza, la desigualdad social y el hambre, así como prevenir la violencia de género, el terrorismo, la trata de personas y el maltrato a la fauna. Apoyamos también a los sectores más vulnerables, promoviendo inclusión, vivienda digna, microeconomía y acceso a servicios básicos."
+    text: "La Fundación Rosario Gatón es una institución de carácter social comprometida con la reducción de la pobreza y la inclusión social. Su labor se orienta al desarrollo de proyectos, actividades y alianzas que generan oportunidades reales, fortalecen capacidades y promueven la participación activa de jóvenes, comunidades, voluntarios, empresas y actores sociales. La Fundación concibe el trabajo conjunto como eje fundamental de su acción: cada persona, desde su ámbito, aporta al logro de una sociedad más justa, inclusiva y solidaria. Su impacto trasciende lo institucional y beneficia al país, al mundo y a cada persona, porque la transformación social se construye con compromiso, responsabilidad y acción sostenida."
     image: "photos/2025-07-22-continua-llevando-esperanza-a-familias-vulnerables/10.webp"
     imageAlt: "Voluntarios de la Fundación Rosario Gatón entregan alimentos a familias vulnerables."
     buttons: []
   - type: "tabs"
-    title: "Misión, visión y valores"
+    title: "Misión, visión y principios"
     surface: true
     items:
       - title: "Misión"
-        html: "<p>Educar, formar y transformar al ciudadano en un ente sostenible, que pueda utilizar herramientas para desarrollar actividades microempresariales productivas, generar ingresos y contribuir al bienestar familiar, comunitario y nacional.</p>"
+        html: "<p>Reducir la pobreza y promover la inclusión social mediante proyectos, formación, voluntariado y alianzas que generen oportunidades reales para las personas y las comunidades.</p>"
       - title: "Visión"
-        html: "<p>Ser una organización nacional e internacional reconocida por su impacto en las comunidades y países donde trabajamos, promoviendo la generación de ingresos, la formación y el empoderamiento ciudadano con integridad, unidad y equidad.</p>"
-      - title: "Valores"
-        html: "<ul><li><strong>Solidaridad:</strong> Comprometidos con el bienestar de los más vulnerables.</li><li><strong>Justicia social:</strong> Promovemos la equidad, la inclusión y los derechos humanos.</li><li><strong>Transparencia:</strong> Actuamos con responsabilidad y ética.</li><li><strong>Compromiso:</strong> Trabajamos con pasión y constancia por el desarrollo sostenible.</li><li><strong>Colaboración:</strong> Fomentamos alianzas institucionales.</li><li><strong>Respeto:</strong> Valoramos la dignidad humana y el medioambiente.</li><li><strong>Innovación social:</strong> Apoyamos soluciones creativas que transformen vidas.</li></ul><div><hr /></div>"
+        html: "<p>Ser una fundación referente por su impacto social, su capacidad de articular esfuerzos y su compromiso con una sociedad más justa, inclusiva y solidaria.</p>"
+      - title: "Principios"
+        html: "<p>Solidaridad, inclusión, compromiso, unidad, acción, transparencia y responsabilidad social, con la juventud como motor de cambio.</p>"
   - type: "imageText"
     title: "Liderazgo"
     text: "Rosario Gaton, Presidente de la Fundación Rosario Gatón. Conoce a las personas que hacen posible nuestro trabajo."

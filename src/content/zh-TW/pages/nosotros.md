@@ -4,7 +4,7 @@ slug: "nosotros"
 locale: "zh-TW"
 order: 20
 nav: true
-description: "認識 Fundación Rosario Gatón：使命、願景、價值觀與團隊。"
+description: "認識 Fundación Rosario Gatón：使命、願景、原則與團隊。"
 legacyPath: "/nosotros/"
 noAutoTranslate: false
 blocks:
@@ -25,20 +25,20 @@ blocks:
         value: "300+"
   - type: "imageText"
     title: "我們是誰？"
-    text: "Fundación Rosario Gatón (FRG) 是一個非營利的人權與社會經濟發展組織，致力於在五大洲建立影響力。我們建立夥伴關係以減少極端貧困、社會不平等和飢餓，並預防性別暴力、恐怖主義、人口販運及虐待動物。我們同時支持最脆弱的族群，推動包容性、尊嚴住宅、微型經濟及取得基本服務的機會。"
+    text: "Fundación Rosario Gatón 是一個致力於減少貧困和促進社會包容的社會機構。其工作旨在推動能夠創造實質機會、強化能力並促進青年、社區、志工、企業及社會各界積極參與的專案、活動與夥伴關係。基金會將攜手合作視為其行動的核心軸心：每個人都在各自的領域中，為實現更公平、更包容、更具團結力的社會做出貢獻。其影響力超越了機構本身，造福了國家、世界與每一個人，因為社會轉型是透過承諾、責任與持續行動建立起來的。"
     image: "photos/2025-07-22-continua-llevando-esperanza-a-familias-vulnerables/10.webp"
     imageAlt: "Fundación Rosario Gatón 的志工正向弱勢家庭發放食物。"
     buttons: []
   - type: "tabs"
-    title: "使命、願景與價值觀"
+    title: "使命、願景與原則"
     surface: true
     items:
       - title: "使命"
-        html: "<p>教育、培訓並將公民轉變為永續的個體，使其能夠運用工具開展具生產力的微型企業活動、創造收入，並為家庭、社區和國家的福祉做出貢獻。</p>"
+        html: "<p>透過專案、培訓、志願服務和夥伴關係減少貧困並促進社會包容，為個人和社區創造實質機會。</p>"
       - title: "願景"
-        html: "<p>成為一個在我們工作所在的社區和國家中以其影響力聞名的國內與國際組織，以誠信、團結和公平推動收入創造、培訓和公民賦權。</p>"
-      - title: "價值觀"
-        html: "<ul><li><strong>團結：</strong>致力於最弱勢群體的福祉。</li><li><strong>社會正義：</strong>我們促進公平、包容與人權。</li><li><strong>透明度：</strong>我們以責任感和道德行事。</li><li><strong>承諾：</strong>我們以熱情和毅力為永續發展努力。</li><li><strong>合作：</strong>我們促進機構間的夥伴關係。</li><li><strong>尊重：</strong>我們重視人的尊嚴與環境。</li><li><strong>社會創新：</strong>我們支持能夠改變生命的創造性解決方案。</li></ul><div><hr /></div>"
+        html: "<p>成為一個以社會影響力、整合各方努力的能力以及對更公平、更包容、更具團結力社會之承諾而聞名的標竿基金會。</p>"
+      - title: "原則"
+        html: "<p>團結、包容、承諾、團結一致、行動、透明度與社會責任，並以青年作為變革的動力。</p>"
   - type: "imageText"
     title: "領導層"
     text: "Fundación Rosario Gatón 會長 Rosario Gaton。認識讓我們的工作得以實現的人們。"

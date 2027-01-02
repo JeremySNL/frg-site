@@ -22,12 +22,24 @@ blocks:
     cards: []
   - type: "imageText"
     title: "¿Quiénes somos?"
-    text: "La Fundación Rosario Gatón (FRG) es una organización de derechos humanos y desarrollo socioeconómico sin fines de lucro, que trabaja para tener presencia en los cinco continentes. Establecemos alianzas para disminuir la extrema pobreza, la desigualdad social y el hambre, así como prevenir la violencia de género, el terrorismo, la trata de personas y el maltrato a la fauna. Apoyamos también a los sectores más vulnerables, promoviendo inclusión, vivienda digna, microeconomía y acceso a servicios básicos."
+    text: "La Fundación Rosario Gatón es una institución de carácter social comprometida con la reducción de la pobreza y la inclusión social."
     image: "photos/2019-01-23-se-reune-con-el-embajador-de-guatemala-para-fortalecer/01.webp"
     imageAlt: "Reunión de trabajo de la Fundación Rosario Gatón con el embajador de Guatemala en República Dominicana."
     buttons:
       - label: "Saber más"
         href: "/nosotros/"
+  - type: "cards"
+    title: "Misión, visión y principios"
+    items:
+      - title: "Misión"
+        icon: "heart"
+        text: "Reducir la pobreza y promover la inclusión social mediante proyectos, formación, voluntariado y alianzas que generen oportunidades reales para las personas y las comunidades."
+      - title: "Visión"
+        icon: "users"
+        text: "Ser una fundación referente por su impacto social, su capacidad de articular esfuerzos y su compromiso con una sociedad más justa, inclusiva y solidaria."
+      - title: "Principios"
+        icon: "briefcase"
+        text: "Solidaridad, inclusión, compromiso, unidad, acción, transparencia y responsabilidad social, con la juventud como motor de cambio."
   - type: "stats"
     items:
       - label: "Años de fundación"

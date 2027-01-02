@@ -4,7 +4,7 @@ slug: "nosotros"
 locale: "en"
 order: 20
 nav: true
-description: "Discover Fundación Rosario Gatón: mission, vision, values, and team."
+description: "Learn about Fundación Rosario Gatón: mission, vision, principles and team."
 legacyPath: "/nosotros/"
 noAutoTranslate: false
 blocks:
@@ -25,20 +25,20 @@ blocks:
         value: "300+"
   - type: "imageText"
     title: "Who We Are"
-    text: "Fundación Rosario Gatón (FRG) is a non-profit human rights and socioeconomic development organization working to establish a presence across all five continents. We forge partnerships to reduce extreme poverty, social inequality, and hunger, as well as to prevent gender-based violence, terrorism, human trafficking, and animal abuse. We also support the most vulnerable sectors by promoting inclusion, decent housing, microeconomics, and access to basic services."
+    text: "Fundación Rosario Gatón is a social institution committed to poverty reduction and social inclusion. Its work focuses on developing projects, activities and partnerships that generate real opportunities, strengthen capacities and promote the active participation of young people, communities, volunteers, businesses and social actors. The Foundation sees joint work as the core of its action: each person, from their own field, contributes to a fairer, more inclusive and supportive society. Its impact goes beyond the institution and benefits the country, the world and every person, because social transformation is built with commitment, responsibility and sustained action."
     image: "photos/2025-07-22-continua-llevando-esperanza-a-familias-vulnerables/10.webp"
     imageAlt: "Fundación Rosario Gatón volunteers distribute food to vulnerable families."
     buttons: []
   - type: "tabs"
-    title: "Mission, Vision, and Values"
+    title: "Mission, vision and principles"
     surface: true
     items:
       - title: "Mission"
-        html: "<p>To educate, train, and transform citizens into sustainable agents capable of utilizing tools to develop productive micro-enterprise activities, generate income, and contribute to family, community, and national well-being.</p>"
+        html: "<p>Reduce poverty and promote social inclusion through projects, training, volunteering and partnerships that generate real opportunities for individuals and communities.</p>"
       - title: "Vision"
-        html: "<p>To be a national and international organization recognized for its impact in the communities and countries where we work, promoting income generation, training, and citizen empowerment with integrity, unity, and equity.</p>"
-      - title: "Values"
-        html: "<ul><li><strong>Solidarity:</strong> Committed to the well-being of the most vulnerable.</li><li><strong>Social Justice:</strong> We promote equity, inclusion, and human rights.</li><li><strong>Transparency:</strong> We act with responsibility and ethics.</li><li><strong>Commitment:</strong> We work with passion and perseverance for sustainable development.</li><li><strong>Collaboration:</strong> We foster institutional partnerships.</li><li><strong>Respect:</strong> We value human dignity and the environment.</li><li><strong>Social Innovation:</strong> We support creative solutions that transform lives.</li></ul><div><hr /></div>"
+        html: "<p>To be a leading foundation for our social impact, our ability to coordinate efforts and our commitment to a fairer, more inclusive and supportive society.</p>"
+      - title: "Principles"
+        html: "<p>Solidarity, inclusion, commitment, unity, action, transparency and social responsibility, with youth as the engine of change.</p>"
   - type: "imageText"
     title: "Leadership"
     text: "Rosario Gaton, President of Fundación Rosario Gatón. Meet the people who make our work possible."
